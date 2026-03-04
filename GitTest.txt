@@ -1,4 +1,8 @@
 this is a new file.
+<<<<<<< HEAD
 add a new line.
 add one line at branch:feature1
 
+=======
+this line is added by branch: feature2
+>>>>>>> feature2
