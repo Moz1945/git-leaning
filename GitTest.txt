@@ -6,3 +6,5 @@ add one line at branch:feature1
 =======
 this line is added by branch: feature2
 >>>>>>> feature2
+new line added at 18:35 on March 4.
+
